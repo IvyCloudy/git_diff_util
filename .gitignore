@@ -8,7 +8,10 @@ output/.checkpoints/
 *.egg-info/
 dist/
 build/
-
+node_modules/
+.idea/
+data/
+*.db
 
 ### macOS template
 # General
